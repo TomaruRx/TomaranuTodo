@@ -79,6 +79,8 @@ input {
   text-transform: uppercase;
 }
 .header-profile {
+  --profile-control-height: 32px;
+  position: relative;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -87,10 +89,69 @@ input {
 .header-profile > span {
   white-space: nowrap;
 }
+.profile-avatar {
+  transform: translateX(6px);
+  flex-shrink: 0;
+  width: var(--profile-control-height);
+  height: var(--profile-control-height);
+  padding: 0;
+  border: 1px solid var(--black);
+  border-radius: 50%;
+  background: var(--white);
+  cursor: pointer;
+}
+.avatar-picker {
+  flex-shrink: 0;
+  width: var(--profile-control-height);
+  height: var(--profile-control-height);
+}
+.avatar-picker-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  z-index: 10;
+  width: 180px;
+  max-width: calc(100vw - 32px);
+  border: 1px solid var(--black);
+  padding: 12px;
+  color: var(--black);
+  background: var(--white);
+  box-shadow: 4px 4px 0 var(--blue);
+  font-family: "MaruMoniKRound", ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.avatar-picker-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.avatar-picker-heading h2 {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+}
+.avatar-picker-close {
+  min-height: 32px;
+  border: 1px solid var(--black);
+  padding: 4px 8px;
+  background: var(--white);
+  cursor: pointer;
+}
+.avatar-picker-close:hover {
+  background: var(--lavender);
+}
+.avatar-picker-content {
+  min-height: 72px;
+  margin-top: 12px;
+}
 .user-name-input {
   width: 70px;
   min-width: 0;
-  min-height: 32px;
+  height: var(--profile-control-height);
+  min-height: var(--profile-control-height);
   border: 1px solid var(--black);
   border-radius: 0;
   padding: 6px 8px;

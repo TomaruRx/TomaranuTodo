@@ -5,6 +5,7 @@ import { initTodos } from "./initTodos";
 import WelcomeMessage from "./WelcomeMessage";
 import TodoList from "./TodoList";
 import HeroArt from "./HeroArt";
+import AvatarPicker from "./AvatarPicker";
 import { v4 as uuid } from "uuid";
 import { twMerge } from "tailwind-merge";
 import dayjs from "dayjs";
@@ -135,6 +136,7 @@ const App = () => {
         <div className="header-rail">
           <span>Tomaranu / Personal task index</span>
           <div className="header-profile">
+            <AvatarPicker />
             <input
               id="userName"
               name="userName"
