@@ -26,6 +26,7 @@ export const initTodos: Todo[] = [
     {
         id: uuid(),
         name: "イラスト",
+        tag: "趣味",
         isDone: true,
         priority: 1,
         deadline: new Date(2026, 10, 11),
