@@ -4,5 +4,5 @@ export type Todo = {
     tag?: string;
     isDone: boolean;
     priority: number;
-    deadline: Date | null; // 注意
+    deadline: Date | null;
 };
